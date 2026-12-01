@@ -45,7 +45,7 @@ Open http://127.0.0.1:4175. Static files are built into dist/. Vercel uses the s
 
 Removed names are case-insensitive: all utm_* names, plus gclid, dclid, fbclid, msclkid, igshid, mc_cid, mc_eid, _ga, _gl, ymclid, yclid, ttclid, twclid, li_fat_id, and srsltid. Names are decoded for matching; retained values are never reserialized.
 
-Protected names: signature, sig, token, access_token, auth, expires, policy, key-pair-id, and x-amz-* / x-goog-* prefixes. Detection preserves the entire original link. Blank lines are ignored; credentials, embedded whitespace, backslashes, relative links, and non-HTTP(S) schemes are rejected.
+Protected names: signature, sig, token, access_token, auth, expires, policy, key-pair-id, and x-amz-* / x-goog-* prefixes. Detection preserves the entire original link. LF, CRLF and CR line endings are accepted, with source line numbers preserved. Blank lines are ignored; credentials, embedded whitespace, backslashes, relative links, and non-HTTP(S) schemes are rejected.
 
 ## Limitations
 

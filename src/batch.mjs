@@ -1,7 +1,7 @@
 import {cleanURL} from './clean.mjs';
 export function cleanBatch(text,{dedupe=false}={}) {
  if(new TextEncoder().encode(text).length>102400) throw Error('Keep input under 100 KiB.');
- const lines=text.split(/\r?\n/);
+ const lines=text.split(/\r\n|\n|\r/);
  if(lines.filter(x=>x.trim()).length>500) throw Error('Use at most 500 links per batch.');
  const seen=new Set();
  return lines.flatMap((line,index)=>{
